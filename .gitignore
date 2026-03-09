@@ -1,0 +1,11 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# Local secrets - never commit real tokens
+/api/config/apiToken.local.ts
+/config/env.dev.local.ts
